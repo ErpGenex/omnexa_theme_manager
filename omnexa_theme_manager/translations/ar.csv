@@ -9,7 +9,9 @@ All,الكل
 All activities,كل الأنشطة
 All branches,كل الفروع
 ALM,إدارة الأصول والخصوم
-"App {0} is not available on this bench. Add it under apps/ and apps.txt, then try again.",بند واجهة
+API,واجهة API
+"App {0} is not available on this bench. Add it under apps/ and apps.txt, then try again.","App {0} is not available on this bench. Add it under apps/ and apps.txt, then try again."
+APPROVED,معتمد
 Asset Insurance,تأمين الأصول
 Assigned To,مُسند إلى
 Assigned To Me,المُسند إليّ
@@ -27,13 +29,13 @@ CAM & recoveries,المصاريف المشتركة والاستردادات
 CAM Budget,ميزانية المصاريف المشتركة
 Campaign ROI,عائد الحملة
 Cancel,إلغاء
-Cannot enable runtime theme: app {0} is not installed on this site.,بند واجهة
-Cannot uninstall {0}: required by {1}. Remove those apps from the site first.,بند واجهة
+Cannot enable runtime theme: app {0} is not installed on this site.,Cannot enable runtime theme: app {0} is not installed on this site.
+Cannot uninstall {0}: required by {1}. Remove those apps from the site first.,Cannot uninstall {0}: required by {1}. Remove those apps from the site first.
 Car Rental,تأجير السيارات
 Card Break,قسم
 Chart,مخطط
 Chart of Accounts,دليل الحسابات
-Choose a file first.,بند واجهة
+Choose a file first.,Choose a file first.
 Closed,مغلق
 Commission Accrual,استحقاق العمولات
 Commission Schedule,جدول العمولات
@@ -68,8 +70,9 @@ Development Budget,ميزانية التطوير
 Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
-"Disable desk theme runtime first, then remove the runtime app.",بند واجهة
+"Disable desk theme runtime first, then remove the runtime app.","Disable desk theme runtime first, then remove the runtime app."
 Documents & Integration,المستندات والتكامل
+DRAFT,مسودة
 E-Invoice,الفاتورة الإلكترونية
 Edit,تعديل
 Education,التعليم
@@ -85,7 +88,7 @@ Executive Dashboard,لوحة المدير التنفيذية
 Explore this workspace,استكشف مساحة العمل
 Factoring,التخصيم
 Field PWA,تطبيق الميدان
-File must be UTF-8 text.,يجب أن ملف بند واجهة.
+File must be UTF-8 text.,File must be UTF-8 text.
 Filters,المرشحات
 Finance Control Exceptions,استثناءات الضوابط المالية
 Finance Control Violations,مخالفات الضوابط المالية
@@ -98,7 +101,7 @@ Fixed Assets,الأصول الثابتة
 Form,نموذج
 Further,المزيد
 General Ledger,دفتر الأستاذ العام
-Get started with Experience Tenant Theme,بند واجهة
+Get started with Experience Tenant Theme,ابدأ بـ سمة المستأجر
 GL Account,حساب GL
 Global Defaults,الإعدادات العامة
 Governance,الحوكمة
@@ -114,7 +117,7 @@ IFRS 16 Liability,التزام الإيجار IFRS 16
 In Progress,قيد التنفيذ
 Industry Solutions,حلول القطاعات
 Insights,رؤى وتحليلات
-Invalid JSON in file.,JSON — بند واجهة
+Invalid JSON in file.,JSON في ملف. غير صالح
 Inventory & development context,المخزون وسياق التطوير
 Inventory KPI Dashboard,لوحة مؤشرات المخزون
 Inventory KPIs,مؤشرات المخزون
@@ -123,7 +126,7 @@ Inventory Reorder Needed,أصناف تحتاج إعادة طلب
 Inventory Stock Items,أصناف المخزون
 Item,الصنف
 Journal Entry,قيد يومية
-JSON root must be an object.,يجب أن JSON — بند واجهة بند واجهة.
+JSON root must be an object.,JSON root must be an object.
 Land & project charter,الأرض وميثاق المشروع
 Land Parcel,قطعة أرض
 Language,اللغة
@@ -133,12 +136,6 @@ Lead acquisition & qualification,اكتساب العملاء وتأهيلهم
 Leasing & occupancy (IFRS 16 / IPSAS rent),التأجير والإشغال (IFRS 16 / IPSAS)
 Leasing Finance,التمويل التأجيري
 Leasing Mandate,تفويض تأجير
-Legal,القانون
-Legal Appointment,موعد قانوني
-Legal Case,قضية قانونية
-Legal Client,عميل قانوني
-Legal Consultation,استشارة قانونية
-Legal Matter,ملف قانوني
 List,قائمة
 Login,تسجيل الدخول
 Login required.,تسجيل الدخول مطلوب.
@@ -151,7 +148,7 @@ Mortgage Finance,التمويل العقاري
 My work,عملي
 New,جديد
 None,لا شيء
-Not permitted,بند واجهة
+Not permitted,Not permitted
 Notifications,الإشعارات
 Number Card,بطاقة رقمية
 Occupancy,الإشغال
@@ -171,7 +168,9 @@ Owner reporting & trust accounting,تقارير الملاك والحسابات 
 Owner Statement,كشف حساب المالك
 Payment Entry,سند قبض/صرف
 Payment Plan Item,بند خطة السداد
+PENDING,قيد الانتظار
 Pending,قيد الانتظار
+PENDING_APPROVAL,قيد الموافقة
 Permit Milestone,معلم التصريح
 Platform & Administration,المنصة والإدارة
 PMC Lease Liability Schedule,جدول التزام الإيجار IFRS 16
@@ -211,6 +210,7 @@ RE unit inventory (sales),مخزون وحدات البيع
 RE Unit Inventory Overview,نظرة عامة على مخزون الوحدات
 Real Estate,العقارات
 Refresh,تحديث
+REJECTED,مرفوض
 Reload,إعادة تحميل
 Rent Aging,أعمار الإيجارات
 Rent billing register,سجل فوترة الإيجار
@@ -224,7 +224,7 @@ Reservations & unit holds,الحجوزات وحجز الوحدات
 Restaurant,المطاعم
 "Return here for shortcuts, charts, and lists for **Audit & Compliance**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **التدقيق والامتثال**.
 "Return here for shortcuts, charts, and lists for **Core ERP**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **ERP الأساسي**.
-"Return here for shortcuts, charts, and lists for **Theme Manager**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **بند واجهة**.
+"Return here for shortcuts, charts, and lists for **Theme Manager**.",ارجع هنا للاختصارات والمخططات والقوائم لـ **سمة مدير**.
 Sales Booking,حجز بيع
 Sales booking register,سجل حجوزات البيع
 Sales Commission Accrual,استحقاق عمولات المبيعات
@@ -248,12 +248,13 @@ Submit,إرسال
 Supplier,المورد
 System Manager,مدير النظام
 Task List,قائمة المهام
-Theme,بند واجهة
-Theme Manager,بند واجهة
+Tenant (Customer),المستأجر (العميل)
+Theme,سمة
+Theme Manager,سمة مدير
 This Month,هذا الشهر
 This Week,هذا الأسبوع
 Timezone,المنطقة الزمنية
-"To confirm, type exactly: {0}",بند واجهة
+"To confirm, type exactly: {0}","To confirm, type exactly: {0}"
 Today,اليوم
 ToDo,مهمة
 Tourism,السياحة
@@ -267,7 +268,7 @@ Unit inventory overview,نظرة عامة على مخزون الوحدات
 Unit Reservation,حجز وحدة
 Unit Reservation Register,سجل حجز الوحدات
 Update,تحديث
-Uploaded file was not found. Try attaching again.,بند واجهة
+Uploaded file was not found. Try attaching again.,Uploaded file was not found. Try attaching again.
 Vehicle Finance,تمويل المركبات
 Warehouse,المستودع
 Workspace,مساحة العمل
