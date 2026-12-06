@@ -1,13 +1,13 @@
 {
  "charts": [],
- "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \u2014 Theme Manager\", \"col\": 12}}, {\"id\": \"tm-h1\", \"type\": \"header\", \"data\": {\"text\": \"<div class=\\\"omnexa-tm-heading\\\"><span class=\\\"h4\\\"><b>Theme Manager</b></span><p class=\\\"text-muted\\\" style=\\\"margin-top:10px;margin-bottom:0;max-width:52rem;line-height:1.5\\\">Design Desk themes per company without code. Save multiple themes, upload your logo, tune colors and typography, then activate one for Desk from the list\u2014other saved themes stay intact. Use JSON import/export for backups. Optional personal desk tweaks (Theme button or <b>Alt+Shift+T</b>) are stored in your browser only.</p></div>\", \"col\": 12}}, {\"id\": \"tm-c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Company & desk themes\", \"col\": 4}}]",
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX — Theme Manager\", \"col\": 12}}, {\"id\": \"tm-h1\", \"type\": \"header\", \"data\": {\"text\": \"<div class=\\\"omnexa-tm-heading\\\"><span class=\\\"h4\\\"><b>Theme Manager</b></span><p class=\\\"text-muted\\\" style=\\\"margin-top:10px;margin-bottom:0;max-width:52rem;line-height:1.5\\\">Design Desk themes per company without code. Save multiple themes, upload your logo, tune colors and typography, then activate one for Desk from the list—other saved themes stay intact. Use JSON import/export for backups. Optional personal desk tweaks (Theme button or <b>Alt+Shift+T</b>) are stored in your browser only.</p></div>\", \"col\": 12}}, {\"id\": \"tm-c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Company & desk themes\", \"col\": 4}}]",
  "creation": "2026-07-20 03:59:46.117687",
  "custom_blocks": [],
  "docstatus": 0,
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "customization",
+ "icon": "es-line-colour",
  "idx": 0,
  "indicator_color": "green",
  "is_hidden": 0,
@@ -39,7 +39,7 @@
  "name": "Theme Manager",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Core & Infrastructure",
+ "parent_page": "Settings",
  "public": 1,
  "quick_lists": [],
  "restrict_to_domain": "",
@@ -48,7 +48,7 @@
    "role": "System Manager"
   }
  ],
- "sequence_id": 2.09,
+ "sequence_id": 52.0,
  "shortcuts": [
   {
    "color": "Blue",

@@ -36,17 +36,16 @@
  "name": "Theme Manager",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "",
+ "parent_page": "Settings",
  "public": 1,
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [
   {
-   "doctype": "Has Role",
    "role": "System Manager"
   }
  ],
- "sequence_id": 48.0,
+ "sequence_id": 52.0,
  "shortcuts": [
   {
    "color": "Blue",
