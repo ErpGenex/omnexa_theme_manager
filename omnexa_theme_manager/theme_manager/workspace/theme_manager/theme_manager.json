@@ -1,6 +1,15 @@
 {
- "charts": [],
- "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX — Theme Manager\", \"col\": 12}}, {\"id\": \"tm-h1\", \"type\": \"header\", \"data\": {\"text\": \"<div class=\\\"omnexa-tm-heading\\\"><span class=\\\"h4\\\"><b>Theme Manager</b></span><p class=\\\"text-muted\\\" style=\\\"margin-top:10px;margin-bottom:0;max-width:52rem;line-height:1.5\\\">Design Desk themes per company without code. Save multiple themes, upload your logo, tune colors and typography, then activate one for Desk from the list—other saved themes stay intact. Use JSON import/export for backups. Optional personal desk tweaks (Theme button or <b>Alt+Shift+T</b>) are stored in your browser only.</p></div>\", \"col\": 12}}, {\"id\": \"tm-c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Company & desk themes\", \"col\": 4}}]",
+ "charts": [
+  {
+   "chart_name": "ThemeManage \u00b7 Experience Tenant Theme Trend",
+   "label": "ThemeManage \u00b7 Experience Tenant Theme Trend"
+  },
+  {
+   "chart_name": "ThemeManage \u00b7 Experience Tenant Theme Vol",
+   "label": "ThemeManage \u00b7 Experience Tenant Theme Vol"
+  }
+ ],
+ "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 Theme Manager\", \"col\": 12}}, {\"id\": \"theme-manager-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Theme Manager</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"All tenant themes\", \"col\": 4}}, {\"id\": \"theme-manager-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New tenant theme\", \"col\": 4}}, {\"id\": \"theme-manager-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Tenant themes\", \"col\": 4}}, {\"id\": \"theme-manager-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-ch0\", \"type\": \"chart\", \"data\": {\"chart_name\": \"ThemeManage \\u00b7 Experience Tenant Theme Trend\", \"col\": 4}}, {\"id\": \"theme-manager-ch1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"ThemeManage \\u00b7 Experience Tenant Theme Vol\", \"col\": 4}}]",
  "creation": "2026-07-20 03:59:46.117687",
  "custom_blocks": [],
  "docstatus": 0,
@@ -33,11 +42,16 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-05 20:40:21.552624",
+ "modified": "2026-12-07 22:32:43.464760",
  "modified_by": "Administrator",
  "module": "Theme Manager",
  "name": "Theme Manager",
- "number_cards": [],
+ "number_cards": [
+  {
+   "label": "Tenant themes",
+   "number_card_name": "Tenant themes"
+  }
+ ],
  "owner": "Administrator",
  "parent_page": "Settings",
  "public": 1,
@@ -51,7 +65,7 @@
  "sequence_id": 52.0,
  "shortcuts": [
   {
-   "color": "Blue",
+   "color": "Cyan",
    "doc_view": "List",
    "icon": "es-line-filetype",
    "label": "All tenant themes",
@@ -59,9 +73,9 @@
    "type": "DocType"
   },
   {
-   "color": "Green",
-   "doc_view": "New",
-   "icon": "es-line-add",
+   "color": "Blue",
+   "doc_view": "List",
+   "icon": "es-line-filetype",
    "label": "New tenant theme",
    "link_to": "Experience Tenant Theme",
    "type": "DocType"
