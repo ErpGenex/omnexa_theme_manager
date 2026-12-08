@@ -1,12 +1,12 @@
 {
  "charts": [
   {
-   "chart_name": "ThemeManage \u00b7 Experience Tenant Theme Trend",
-   "label": "ThemeManage \u00b7 Experience Tenant Theme Trend"
+   "chart_name": "ThemeManage · Experience Tenant Theme Trend",
+   "label": "ThemeManage · Experience Tenant Theme Trend"
   },
   {
-   "chart_name": "ThemeManage \u00b7 Experience Tenant Theme Vol",
-   "label": "ThemeManage \u00b7 Experience Tenant Theme Vol"
+   "chart_name": "ThemeManage · Experience Tenant Theme Vol",
+   "label": "ThemeManage · Experience Tenant Theme Vol"
   }
  ],
  "content": "[{\"id\": \"erpgenex-onboarding\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"ERPGENEX \\u2014 Theme Manager\", \"col\": 12}}, {\"id\": \"theme-manager-h\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Theme Manager</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-ops\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Operations</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-op0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"All tenant themes\", \"col\": 4}}, {\"id\": \"theme-manager-op1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New tenant theme\", \"col\": 4}}, {\"id\": \"theme-manager-rpt\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Reports</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-kpi\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>KPIs</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-nc0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Tenant themes\", \"col\": 4}}, {\"id\": \"theme-manager-chr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Charts</b></span>\", \"col\": 12}}, {\"id\": \"theme-manager-ch0\", \"type\": \"chart\", \"data\": {\"chart_name\": \"ThemeManage \\u00b7 Experience Tenant Theme Trend\", \"col\": 4}}, {\"id\": \"theme-manager-ch1\", \"type\": \"chart\", \"data\": {\"chart_name\": \"ThemeManage \\u00b7 Experience Tenant Theme Vol\", \"col\": 4}}]",
@@ -69,14 +69,6 @@
    "doc_view": "List",
    "icon": "es-line-filetype",
    "label": "All tenant themes",
-   "link_to": "Experience Tenant Theme",
-   "type": "DocType"
-  },
-  {
-   "color": "Blue",
-   "doc_view": "List",
-   "icon": "es-line-filetype",
-   "label": "New tenant theme",
    "link_to": "Experience Tenant Theme",
    "type": "DocType"
   }
