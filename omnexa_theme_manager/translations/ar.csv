@@ -10,7 +10,7 @@ All activities,كل الأنشطة
 All branches,كل الفروع
 ALM,إدارة الأصول والخصوم
 API,واجهة API
-"App {0} is not available on this bench. Add it under apps/ and apps.txt, then try again.","App {0} is not available on this bench. Add it under apps/ and apps.txt, then try again."
+"App {0} is not available on this bench. Add it under apps/ and apps.txt, then try again.","تطبيق {0} هو ليس متاح في هذا bench. إضافة هو تحت التطبيقات/ و apps.txt, ثم حاول مرة أخرى."
 APPROVED,معتمد
 Asset Insurance,تأمين الأصول
 Assigned To,مُسند إلى
@@ -29,8 +29,8 @@ CAM & recoveries,المصاريف المشتركة والاستردادات
 CAM Budget,ميزانية المصاريف المشتركة
 Campaign ROI,عائد الحملة
 Cancel,إلغاء
-Cannot enable runtime theme: app {0} is not installed on this site.,Cannot enable runtime theme: app {0} is not installed on this site.
-Cannot uninstall {0}: required by {1}. Remove those apps from the site first.,Cannot uninstall {0}: required by {1}. Remove those apps from the site first.
+Cannot enable runtime theme: app {0} is not installed on this site.,لا يمكن تفعيل runtime سمة: تطبيق {0} هو ليس مُثبَّت في هذا موقع.
+Cannot uninstall {0}: required by {1}. Remove those apps from the site first.,لا يمكن إلغاء التثبيت {0}: مطلوب بواسطة {1}. إزالة تلك التطبيقات من موقع أول.
 Car Rental,تأجير السيارات
 Card Break,قسم
 Chart,مخطط
@@ -70,7 +70,7 @@ Development Budget,ميزانية التطوير
 Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
-"Disable desk theme runtime first, then remove the runtime app.","Disable desk theme runtime first, then remove the runtime app."
+"Disable desk theme runtime first, then remove the runtime app.","تعطيل desk سمة runtime أول, ثم إزالة runtime تطبيق."
 Documents & Integration,المستندات والتكامل
 DRAFT,مسودة
 E-Invoice,الفاتورة الإلكترونية
@@ -88,7 +88,7 @@ Executive Dashboard,لوحة المدير التنفيذية
 Explore this workspace,استكشف مساحة العمل
 Factoring,التخصيم
 Field PWA,تطبيق الميدان
-File must be UTF-8 text.,File must be UTF-8 text.
+File must be UTF-8 text.,ملف يجب يكون UTF 8 text.
 Filters,المرشحات
 Finance Control Exceptions,استثناءات الضوابط المالية
 Finance Control Violations,مخالفات الضوابط المالية
@@ -254,7 +254,7 @@ Theme Manager,سمة مدير
 This Month,هذا الشهر
 This Week,هذا الأسبوع
 Timezone,المنطقة الزمنية
-"To confirm, type exactly: {0}","To confirm, type exactly: {0}"
+"To confirm, type exactly: {0}","إلى تأكيد, نوع exactly: {0}"
 Today,اليوم
 ToDo,مهمة
 Tourism,السياحة
@@ -268,7 +268,7 @@ Unit inventory overview,نظرة عامة على مخزون الوحدات
 Unit Reservation,حجز وحدة
 Unit Reservation Register,سجل حجز الوحدات
 Update,تحديث
-Uploaded file was not found. Try attaching again.,Uploaded file was not found. Try attaching again.
+Uploaded file was not found. Try attaching again.,مرفوع ملف كان ليس وُجد. حاول attaching مرة أخرى.
 Vehicle Finance,تمويل المركبات
 Warehouse,المستودع
 Workspace,مساحة العمل
