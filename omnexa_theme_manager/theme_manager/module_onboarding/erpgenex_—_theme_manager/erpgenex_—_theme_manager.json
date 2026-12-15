@@ -13,7 +13,7 @@
  "documentation_url": "https://frappe.io/framework",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-12-15 13:09:39.913563",
+ "modified": "2026-12-15 20:30:54.644395",
  "modified_by": "Administrator",
  "module": "Theme Manager",
  "name": "ERPGENEX \u2014 Theme Manager",
@@ -21,6 +21,9 @@
  "steps": [
   {
    "step": "ERPGENEX-WS-theme_manager-01-experience_tenant_theme"
+  },
+  {
+   "step": "ERPGENEX-WS-theme_manager-02-experience_tenant_theme"
   },
   {
    "step": "ERPGENEX-WS-theme_manager-home"
